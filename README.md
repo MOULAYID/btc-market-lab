@@ -1,9 +1,17 @@
 # BTC Market Lab 🧪⚡
 
+BTC Market Lab is an interactive research dashboard for comparing Bitcoin market movements with prediction-market order books. It supports simulated fills and synchronized A/B replay so a user can compare execution assumptions on the same recorded inputs.
+
+## Start here
+
+- [Execution tests](test_engine.py) cover timing and order-fill behavior.
+- [Simulation engine](engine.py) and [dashboard entry point](src/main.tsx) show how the Python and TypeScript pieces fit together.
+- Treat reported fills and outcomes as paper execution under the selected assumptions.
+
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-btc--market--lab.onrender.com-success?style=for-the-badge&logo=render)](https://btc-market-lab.onrender.com)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-MOULAYID%2Fbtc--market--lab-blue?style=for-the-badge&logo=github)](https://github.com/MOULAYID/btc-market-lab)
 
-> 🚀 **Live Dashboard:** Experience the terminal live in your browser at **[https://btc-market-lab.onrender.com](https://btc-market-lab.onrender.com)**!
+> [Hosted dashboard](https://btc-market-lab.onrender.com/)
 
 An interactive research terminal and replay simulator for studying latency arbitrage between **Bitcoin spot price moves (Binance)** and **prediction market order books (Polymarket)**.
 
